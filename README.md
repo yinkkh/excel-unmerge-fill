@@ -18,3 +18,5 @@
 - 读取每个工作表的 `!merges` 合并区域，取左上角值，按行列循环填充，最后移除 `!merges`，即完成「取消合并」。
 - 用 `blankrows: true` 保留空行，保证合并区域的原始行号不偏移；日期、数字按原始类型保留。
 - 手动列数只约束填充和矩阵宽度，超出该列的合并部分不处理。
+<img width="1391" height="320" alt="image" src="https://github.com/user-attachments/assets/006e5ca0-3369-4ccb-9eb6-963eb93ac9f8" />
+
